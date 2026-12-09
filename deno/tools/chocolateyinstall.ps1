@@ -1,7 +1,7 @@
 ﻿$ErrorActionPreference = 'Stop';
 
-$url64 = 'https://github.com/denoland/deno/releases/download/v2.9.8/deno-x86_64-pc-windows-msvc.zip'
-$checksum64 = '3e59eeafba5dab9f09878dcd1d3d552264bf227483177a9c80fe82cc8dc801b62c24ce21ad15402142756df94b12a04d7a49360e9b3d09f6c8b778db8f147ba5'
+$url64 = 'https://github.com/denoland/deno/releases/download/v2.9.9/deno-x86_64-pc-windows-msvc.zip'
+$checksum64 = 'fa5ef5be076ff8a9629179b0c7c672a9e0a12c8cde55fdb61422dd0c4df00359d584f1c647d23550ce9233c5f061242fe654d24b7c8d149a7a33243c6685cea9'
 $checksumType64 = 'sha512'
 $UnzipLocation = Join-Path $env:ChocolateyInstall (Join-Path 'lib' $env:ChocolateyPackageName)
 
