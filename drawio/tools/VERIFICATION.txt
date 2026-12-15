@@ -1,5 +1,5 @@
 
 VERIFICATION
-Download from here: 'https://github.com/jgraph/drawio-desktop/releases/download/v32.8.0/draw.io-32.8.0-windows-installer.exe'
+Download from here: 'https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-32.8.8-windows-installer.exe'
 
-if (get-filehash -algorithm sha512 draw.io-setup-signed-32.8.0).hash = 'affb51a62fc27d69d710d895536e7922c7e94890862a5c259e37045b67e9d51e098d089d1264505b0a80593eafc9575675c2fdb8fbacec546a1083693de51f81'
+if (get-filehash -algorithm sha512 draw.io-setup-signed-32.8.8).hash = 'ebc0697fdcf785cab36785995529c591f8d684ffe10bc1e984dd65a269ba06781e861193a08b93d0c0dec4c2504df89c5bf58eb4164324c07af8169d915274da'
