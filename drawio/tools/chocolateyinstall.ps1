@@ -1,6 +1,6 @@
 ﻿$ErrorActionPreference = 'Stop';
 $toolsDir   = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
-$drawioversion = '32.8.8'
+$drawioversion = '33.0.6'
 $url        = "https://github.com/jgraph/drawio-desktop/releases/download/v$drawioversion/draw.io-$drawioversion-windows-installer.exe"
 
 $packageArgs = @{
@@ -9,7 +9,7 @@ $packageArgs = @{
   fileType      = 'EXE'
   url           = $url
   softwareName  = 'drawio*'
-  checksum      = 'ebc0697fdcf785cab36785995529c591f8d684ffe10bc1e984dd65a269ba06781e861193a08b93d0c0dec4c2504df89c5bf58eb4164324c07af8169d915274da'
+  checksum      = '7ddbaea441087ddf19942464bcbafb37bc17b619d3179a945a5c181c2a5a91e81ffadc72f2c6b050e43abd39c6f6769be52e06de30dff527a009fc546cb2a76e'
   checksumType  = 'sha512'
   silentArgs   = '/S'
 }
