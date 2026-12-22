@@ -4,8 +4,8 @@ $args = @{
   PackageName = $env:ChocolateyPackageName
   FileType = 'exe'
   SilentArgs = '/VERYSILENT'
-  Url64bit = 'https://github.com/authpass/authpass/releases/download/v1.9.11/AuthPass-setup-1.9.11_2007.exe'
-  Checksum64 = 'f9d5c143bee5a055e58d00fd7a259f3b97905be15856ffdb944a301679bde3a73027346758ae1cf444bd5fefb8f7f3da5bb5edd10aa04b0485764f908dd70f1a'
+  Url64bit = 'https://github.com/authpass/authpass/releases/download/v1.9.14/AuthPass-setup-1.9.14_2385.exe'
+  Checksum64 = '561a7b10aa475992865dff4596527b4273161068dabb7a52397db5759c149f0ed654fd8328ada8212abda256ec20800324595f7372d019451f827bc2b6d2d8db'
   ChecksumType64 = 'sha512'
 }
 
