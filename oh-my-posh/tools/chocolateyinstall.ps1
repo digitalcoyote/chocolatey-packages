@@ -26,8 +26,8 @@ $msixFile  = Join-Path $toolsDir 'install-x64.msix'
 
 $DownloadArgs = @{ 
     PackageName    = $env:ChocolateyPackageName
-    Url64bit       = 'https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.3/install-x64.msix'
-    Checksum64     = '8a2ccecd355a9d4c2cac1d576252569120452f7f12808bcf3830179191351c0f'
+    Url64bit       = 'https://github.com/JanDeDobbeleer/oh-my-posh/releases/download/v33.4.4/install-x64.msix'
+    Checksum64     = '4ff56a9a75916f607d843248e15e44123ce8cbf9bab1297654e9f6d2dbf6f8c2'
     ChecksumType64 = 'sha256'
     FileFullPath   = $msixFile
 }
